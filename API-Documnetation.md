@@ -86,3 +86,11 @@ This API takes an image as input and then processes it using fuzzy-matching and 
 
 ![image](https://user-images.githubusercontent.com/44058062/164372178-901a8642-9688-4cd7-9802-386ceb51ffc8.png)
 
+# API 6: Health
+### Type: GET Request
+
+This API checks if the backend is running and the HTTP service has been started. 
+
+### URL: http://localhost:3000/health
+
+![image](https://user-images.githubusercontent.com/44058062/164374238-8fc5724c-66f0-4a48-8672-366f88133cdf.png)
