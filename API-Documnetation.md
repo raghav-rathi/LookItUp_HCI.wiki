@@ -16,7 +16,7 @@ This API takes the details of the user trying to sign up and stores them in the 
 
 ![image](https://user-images.githubusercontent.com/44058062/164351560-084b50dc-5bdc-4363-9721-86b99279c453.png)
 
-API 2: Register a user
+# API 2: Register a user
 
 ### Type: POST Request
 
