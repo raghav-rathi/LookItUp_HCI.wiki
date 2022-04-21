@@ -68,3 +68,4 @@ This API logs-out the currently signed-in user, and deletes all the locally stor
 ### Return body: 
 
 ![image](https://user-images.githubusercontent.com/44058062/164358597-386f2314-ed74-42e8-8d4c-1e0235e70a81.png)
+
