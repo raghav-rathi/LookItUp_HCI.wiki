@@ -69,3 +69,20 @@ This API logs-out the currently signed-in user, and deletes all the locally stor
 
 ![image](https://user-images.githubusercontent.com/44058062/164358597-386f2314-ed74-42e8-8d4c-1e0235e70a81.png)
 
+# API 5: Logs out a user
+### Type: POST Request
+
+This API takes an image as input and then processes it using fuzzy-matching and OCR. First, the text from the image is identified using OCR, then the list of ingredients is identified. After this step, ingredients are selected one by one and compared against the database using fuzzy matching. The list of ingredients from the database is fetched using queries and mySQL. Once  a match is found, that ingredient along with its rating and description is returned. 
+
+### URL: http://localhost:3000/scanner
+
+![image](https://user-images.githubusercontent.com/44058062/164371965-9ad958f1-fad9-486f-9df1-e661e35d3491.png)
+
+### Sample POST body:
+ 
+![trialocr4](https://user-images.githubusercontent.com/44058062/164372091-caeca30a-1d8f-4287-9e5e-f92ba0ce2d7a.jpg)
+
+### Return body: 
+
+![image](https://user-images.githubusercontent.com/44058062/164372178-901a8642-9688-4cd7-9802-386ceb51ffc8.png)
+
