@@ -34,3 +34,21 @@ This API takes checks the email-id and password input by the user against the va
 
 ![image](https://user-images.githubusercontent.com/44058062/164354511-35b28d6c-5358-42a9-a4b8-20934ff65a0c.png)
 
+# API 3: Register a user
+
+### Type: GET Request
+
+This API checks to see if the user is currently logged in. If a user is logged in right now it will return the user details such as email, user-id, etc. Also creates a cookie for the current user.
+
+### URL: http://localhost:8081/api/user
+
+![image](https://user-images.githubusercontent.com/44058062/164355528-fbcfc86a-2106-4581-8700-5e1dea6f3ad4.png)
+
+### Sample Query params: 
+
+![image](https://user-images.githubusercontent.com/44058062/164355795-36afa626-1fac-4dfa-b3d7-c06485f7a3aa.png)
+
+### Return body: 
+
+![image](https://user-images.githubusercontent.com/44058062/164355826-a3a441d1-dad2-4401-af85-8eec35c7b098.png)
+
