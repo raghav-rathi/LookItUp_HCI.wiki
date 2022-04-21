@@ -52,3 +52,19 @@ This API checks to see if the user is currently logged in. If a user is logged i
 
 ![image](https://user-images.githubusercontent.com/44058062/164355826-a3a441d1-dad2-4401-af85-8eec35c7b098.png)
 
+# API 4: Logs out a user
+### Type: GET Request
+
+This API logs-out the currently signed-in user, and deletes all the locally stored data such as cookies. 
+
+### URL: http://localhost:8081/api/user
+
+![image](https://user-images.githubusercontent.com/44058062/164357940-2469796f-822b-4c04-bf58-400066b31ac1.png)
+
+### Sample Query params: 
+
+![image](https://user-images.githubusercontent.com/44058062/164358565-3091bdac-3c08-41d0-9f27-46f3a6026c0c.png)
+
+### Return body: 
+
+![image](https://user-images.githubusercontent.com/44058062/164358597-386f2314-ed74-42e8-8d4c-1e0235e70a81.png)
